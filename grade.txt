@@ -1,0 +1,18 @@
+[weights]
+test 20
+homework 20
+project 10
+final 20
+quizzes 10
+midterm 10
+attendance 10
+
+[scores]
+test 50 100
+homework 80 90 89
+project 85
+final 2
+quizzes 100 90
+midterm 88
+attendance 100
+
